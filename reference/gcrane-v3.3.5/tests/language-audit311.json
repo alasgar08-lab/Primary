@@ -1,0 +1,169 @@
+{
+  "en": [],
+  "th": [
+    {
+      "page": "overview",
+      "text": "โหลดคลังเครน PDF ลงฟอร์ม"
+    },
+    {
+      "page": "overview",
+      "text": "เปิดไฟล์โครงการ JSON"
+    },
+    {
+      "page": "bim",
+      "text": "ส่งออกรายงาน CSV"
+    },
+    {
+      "page": "overview",
+      "text": "เปิดโครงการ JSON ที่บันทึกไว้"
+    },
+    {
+      "page": "overview",
+      "text": "นำเข้า IFC"
+    },
+    {
+      "page": "overview",
+      "text": "บันทึกโครงการ JSON"
+    },
+    {
+      "page": "overview",
+      "text": "ดาวน์โหลดแอป HTML"
+    },
+    {
+      "page": "bim",
+      "text": "เลือกไฟล์ IFC"
+    },
+    {
+      "page": "cranes",
+      "text": "นำเข้าคลังเครน JSON"
+    },
+    {
+      "page": "cranes",
+      "text": "ส่งออกคลังเครน JSON"
+    },
+    {
+      "page": "cranes",
+      "text": "40 m jib / 24 m hook"
+    },
+    {
+      "page": "optimization",
+      "text": "DEMO TC-40 · 6 t"
+    },
+    {
+      "page": "cranes",
+      "text": "ความเร็วหมุน (deg/นาที)"
+    },
+    {
+      "page": "cranes",
+      "text": "▦ วางจาก Excel / CSV"
+    },
+    {
+      "page": "cranes",
+      "text": "ส่งออกผลวิเคราะห์ JSON"
+    },
+    {
+      "page": "site",
+      "text": "ชั้น IFC สำหรับตรวจฐาน"
+    },
+    {
+      "page": "site",
+      "text": "แก้วงขอบด้วยพิกัดไซต์หน่วยเมตร (JSON คู่ แนวขวาง,แนวยาว)"
+    },
+    {
+      "page": "site",
+      "text": "ใช้รอยจาก IFC"
+    },
+    {
+      "page": "site",
+      "text": "CSV จุดทั้งหมด"
+    },
+    {
+      "page": "phase5",
+      "text": "เชื้อเพลิงขณะรถรอ (L/min)"
+    },
+    {
+      "page": "optimization",
+      "text": "การประมวลผล · CPU / GPU"
+    },
+    {
+      "page": "optimization",
+      "text": "แต่ละตัวเลือกเชื่อมความยาวแขน ชุดสลิง และตารางพิกัดยกของตนเอง กด Ctrl/Cmd หรือ Shift เพื่อเลือกหลายชุด ต้องกรอกข้อมูลที่ขาดก่อนคำนวณ"
+    },
+    {
+      "page": "optimization",
+      "text": "CSV"
+    },
+    {
+      "page": "optimization",
+      "text": "NSGA-II"
+    },
+    {
+      "page": "optimization",
+      "text": "Memetic NSGA-II"
+    },
+    {
+      "page": "optimization",
+      "text": "NSGA-III"
+    },
+    {
+      "page": "optimization",
+      "text": "MOEA/D"
+    },
+    {
+      "page": "optimization",
+      "text": "MOPSO"
+    },
+    {
+      "page": "optimization",
+      "text": "↓ ข้อมูล Engine JSON"
+    },
+    {
+      "page": "optimization",
+      "text": "ส่งออกข้อมูลวิเคราะห์ข้อผิดพลาด JSON"
+    },
+    {
+      "page": "optimization",
+      "text": "เส้นตาราง EF (กก.คาร์บอนเทียบเท่า/kWh)"
+    },
+    {
+      "page": "optimization",
+      "text": "เตรียมรถก่อนยก (min)"
+    },
+    {
+      "page": "optimization",
+      "text": "รอบเตรียมรถนอกไซต์ (min)"
+    },
+    {
+      "page": "optimization",
+      "text": "ดีเซล (THB/L)"
+    },
+    {
+      "page": "optimization",
+      "text": "ส่งออก ตารางยก CSV"
+    },
+    {
+      "page": "optimization",
+      "text": "ส่งออก ตารางรถ CSV"
+    },
+    {
+      "page": "optimization",
+      "text": "ส่งออก เงื่อนไข CSV"
+    },
+    {
+      "page": "optimization",
+      "text": "ส่งออก วัสดุ CSV"
+    },
+    {
+      "page": "logistics",
+      "text": "ค่าเช่าลานกอง (THB/m²/day)"
+    },
+    {
+      "page": "logistics",
+      "text": "พักวัสดุ handling time (นาที)"
+    },
+    {
+      "page": "simulation",
+      "text": "ส่งออกแผน JSON"
+    }
+  ]
+}
